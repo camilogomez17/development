@@ -64,3 +64,6 @@
 [submodule "mod-2/tip/tip-1-6-string-fluency"]
 	path = mod-2/tip/tip-1-6-string-fluency
 	url = https://github.com/The-Marcy-Lab-School/tip-1-6-string-fluency.git
+[submodule "mod-2/tip/swe-2-6-lambda"]
+	path = mod-2/tip/swe-2-6-lambda
+	url = https://github.com/The-Marcy-Lab-School/swe-2-6-lambda

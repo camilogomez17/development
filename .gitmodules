@@ -67,3 +67,9 @@
 [submodule "mod-2/tip/swe-2-6-lambda"]
 	path = mod-2/tip/swe-2-6-lambda
 	url = https://github.com/The-Marcy-Lab-School/swe-2-6-lambda
+[submodule "mod-1/tip-1-8-dictionary-fluency"]
+	path = mod-1/tip-1-8-dictionary-fluency
+	url = https://github.com/The-Marcy-Lab-School/tip-1-8-dictionary-fluency.git
+[submodule "mod-2/tip/tip-1-8-dictionary-fluency"]
+	path = mod-2/tip/tip-1-8-dictionary-fluency
+	url = https://github.com/The-Marcy-Lab-School/tip-1-8-dictionary-fluency.git

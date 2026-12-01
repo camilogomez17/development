@@ -76,3 +76,6 @@
 [submodule "mod-2/swe-f26-2-2-properties-inheritance-python-camilogomez17"]
 	path = mod-2/swe-f26-2-2-properties-inheritance-python-camilogomez17
 	url = https://github.com/marcy-lms/swe-f26-2-2-properties-inheritance-python-camilogomez17.git
+[submodule "mod-2/tip/tip-2-1-accumulator-problems"]
+	path = mod-2/tip/tip-2-1-accumulator-problems
+	url = https://github.com/The-Marcy-Lab-School/tip-2-1-accumulator-problems.git

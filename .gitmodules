@@ -79,3 +79,6 @@
 [submodule "mod-2/tip/tip-2-1-accumulator-problems"]
 	path = mod-2/tip/tip-2-1-accumulator-problems
 	url = https://github.com/The-Marcy-Lab-School/tip-2-1-accumulator-problems.git
+[submodule "mod-2/tip/tip-2-2-find-problems"]
+	path = mod-2/tip/tip-2-2-find-problems
+	url = https://github.com/The-Marcy-Lab-School/tip-2-2-find-problems.git

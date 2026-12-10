@@ -85,3 +85,6 @@
 [submodule "mod-1/swe-f26-sr-2-1-classes-python-camilogomez17"]
 	path = mod-1/swe-f26-sr-2-1-classes-python-camilogomez17
 	url = https://github.com/marcy-lms/swe-f26-sr-2-1-classes-python-camilogomez17.git
+[submodule "mod-0/swe-f26-sr-2-2-properties-inheritance-python-camilogomez17"]
+	path = mod-0/swe-f26-sr-2-2-properties-inheritance-python-camilogomez17
+	url = https://github.com/marcy-lms/swe-f26-sr-2-2-properties-inheritance-python-camilogomez17.git
